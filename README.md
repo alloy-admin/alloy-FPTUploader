@@ -1,0 +1,1 @@
+# Alloy. FlowPT Uploader\n\nMedia upload tool for Flow Production Tracking (FPT / ShotGrid).\n\nDownload the latest release from the [Releases](https://github.com/alloy-admin/alloy-FPTUploader/releases) page.
